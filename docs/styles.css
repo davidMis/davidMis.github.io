@@ -15,7 +15,8 @@ h3 { font-size: 1em; margin: 1.5em 0 0.3em; }
 a { color: #0645ad; }
 img { max-width: 100%; height: auto; }
 
-nav { font-size: 0.95em; }
+nav { font-size: 0.95em; padding-bottom: 0.5em; border-bottom: 1px solid #ddd; }
+nav a[aria-current] { color: inherit; text-decoration: none; font-weight: bold; }
 
 .photo { float: right; width: 130px; margin: 0.8em 0 1em 1.5em; }
 
