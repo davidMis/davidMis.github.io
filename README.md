@@ -8,7 +8,6 @@ The published site lives in `docs/`:
 
 - `docs/index.html` - home page
 - `docs/news.html` - news archive
-- `docs/writing.html` - writing
 - `docs/styles.css` - shared styles
 - `docs/files/DavidMis-CV.pdf` - PDF CV
 - `docs/files/` - site images and static assets
